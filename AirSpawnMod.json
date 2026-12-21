@@ -17,11 +17,11 @@
     {
       "type": "plugin",
       "fileName": "AirSpawnMod.zip",
-      "downloadUrl": "https://github.com/mosdef31/NOAS/releases/download/v1.2.0/AirSpawnMod.dll",
-      "gameVersion": "0.34",
+      "downloadUrl": "https://github.com/shadow01148/NOAS/releases/download/v1.2.0/AirSpawnMod.dll",
+      "gameVersion": "0.35",
       "version": "1.2.0",
       "category": "release",
-      "hash": "fcc5646795df7ed910632fb8a016cb0b6ebe9e425f63f301a58297a70881dc49"
+      "hash": "731ebb644afe58f9aa3da778a3a86df1b09997986e93625434c4596c68b99a0f"
     },
     {
       "type": "plugin",
